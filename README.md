@@ -1,7 +1,14 @@
 <h2 align="center">Hi, I'm intermission88 👋</h2>
 
+<h3 align="center">🥜 Community Manager at the <a href="https://discord.gg/r6vBWKAqCK">Peanuts Native Discord</a></h3>
+
 <p align="center">
-  I build things for handhelds: Switch games running natively on dual-screen Android, and tools that keep a Steam Deck up to date.
+  I run the Peanuts Native community, and I build things for handhelds: Switch games running natively on dual-screen Android, and tools that keep a Steam Deck up to date.
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/r6vBWKAqCK"><img alt="Discord" src="https://img.shields.io/badge/Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://peanuts-native.dev/"><img alt="Website" src="https://img.shields.io/badge/peanuts--native.dev-F4A261?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 ---
@@ -13,6 +20,8 @@
   <img alt="language" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android%2013%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Vulkan" src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white">
+  <a href="https://peanuts-native.dev/"><img alt="Website" src="https://img.shields.io/badge/Website-F4A261?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://discord.gg/r6vBWKAqCK"><img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 **Nintendo Switch games running natively on Android dual-screen handhelds, with a live companion on the second screen.**
