@@ -29,8 +29,9 @@ What I work on:
 - 🔧 **Host and translator fixes**: GPU hangs, crashes and frame-rate problems, tested on a real AYN Thor
 - 🎨 **Launcher UI**: library, settings and in-game overlay
 
-<details>
-<summary><b>What I've contributed so far</b> (60+ pull requests)</summary>
+### What I've contributed so far
+
+<sub>60+ pull requests</sub>
 
 #### 🎮 Games brought up on Android (AYN Thor)
 
@@ -60,7 +61,6 @@ STORY OF SEASONS: Grand Bazaar · EA SPORTS FC 27 update · Mario Kart 8 Deluxe 
 - PC/Mac builder: phone packs from NSP/XCI, Oodle and Unreal shader decoding on macOS and arm64
 - On-device packer fixes, a large-cluster drive warning, and a guide for adding new games
 
-</details>
 
 ---
 
