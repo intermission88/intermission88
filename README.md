@@ -31,45 +31,14 @@ code is rewritten to run directly on the phone's CPU, its graphics are replayed 
 translated on the device. On a dual-screen handheld like the **AYN Thor**, the game plays on the top screen and the
 bottom screen shows a companion for that game: a map, your party, items or quests, read live from the running game.
 
-What I work on:
+### My contributions
 
-- 🎮 **Bringing up new titles**: game profiles, shader tables and per-build fixes
-- 🖥️ **The dual-screen companion**: loading, live game reads and the second-screen UI
-- 🔧 **Host and translator fixes**: GPU hangs, crashes and frame-rate problems, tested on a real AYN Thor
-- 🎨 **Launcher UI**: library, settings and in-game overlay
+60+ pull requests so far:
 
-### What I've contributed so far
-
-<sub>60+ pull requests</sub>
-
-#### 🎮 Games brought up on Android (AYN Thor)
-
-Minecraft Dungeons II · LEGO 2K Drive · LEGO MARVEL Super Heroes · LEGO CITY UNDERCOVER · Super Mario RPG ·
-Kirby's Return to Dream Land Deluxe · Kirby Star Allies · Kirby and the Forgotten Land · Super Mario 3D World +
-Bowser's Fury · Captain Toad: Treasure Tracker · WarioWare: Get It Together! · Advance Wars 1+2: Re-Boot Camp ·
-13 Sentinels: Aegis Rim · Tetris Effect: Connected · Digimon Story Time Stranger · Tomodachi Life: Living the Dream ·
-STORY OF SEASONS: Grand Bazaar · EA SPORTS FC 27 update · Mario Kart 8 Deluxe 4.0.1
-
-#### ⚡ Performance and graphics
-
-- Kirby and the Forgotten Land: frame limits on the game's own clock (no more 4 fps collapse), 30 fps held on Turnip
-- All eight CPU threads used by packs built on Windows
-- Lock spinning before sleeping for a guest-mutex convoy (EA SPORTS FC 27 stutter)
-- Vulkan fixes: shader image view formats, multisample resolves, integer resolution scaling
-- NVN sampler getters, movie colour space, Unreal heap alignment for PhysX, LEGO MARVEL streets drawn as noise
-
-#### 🖥️ Bottom screen and overlay
-
-- Stats page for games without a companion: frame rate, frame generation, console mode, frame cap, pause, brightness
-- The in-game overlay pill and a table with a live frame-time graph, 1% low and SoC temperature
-- CRT filter with handheld LCD looks (Dot matrix, LCD3x), also on the companion screen
-- Play time tracking, Home sort (last played, name, recently added, play time), game speed in the overlay
-
-#### 🔧 Tools
-
-- PC/Mac builder: phone packs from NSP/XCI, Oodle and Unreal shader decoding on macOS and arm64
-- On-device packer fixes, a large-cluster drive warning, and a guide for adding new games
-
+- 🎮 **19 games brought up** on the AYN Thor, including Minecraft Dungeons II, the LEGO games, Super Mario RPG and four Kirby titles
+- ⚡ **Performance and graphics fixes**: frame pacing, CPU threads, stutter and Vulkan rendering
+- 🖥️ **Bottom screen and overlay**: the stats page, the in-game overlay, CRT filters and play time
+- 🔧 **Tools**: the PC/Mac pack builder and a guide for adding new games
 
 ---
 
