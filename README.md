@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" width="880" alt="intermission88, community manager of the Peanuts Native Discord. Peanuts Native runs Switch games natively on dual-screen Android handhelds.">
 </picture>
