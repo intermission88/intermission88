@@ -18,7 +18,7 @@ It is not an emulator: the game's own code is rewritten to run on the phone's CP
 <td width="50%" valign="top">
 <img src="assets/icon-pad.svg" width="28" alt=""><br>
 <b>New games</b><br>
-Brought up on the AYN Thor, from Minecraft Dungeons II and the LEGO games to Super Mario RPG and Kirby.
+Brought up on the AYN Thor, including Super Mario 3D World + Bowser's Fury, Kirby and the Forgotten Land, Kirby Star Allies and Super Mario RPG.
 </td>
 <td width="50%" valign="top">
 <img src="assets/icon-bolt.svg" width="28" alt=""><br>
