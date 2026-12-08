@@ -7,6 +7,8 @@
 
 **[Join the Peanuts Native Discord](https://discord.gg/r6vBWKAqCK)**&emsp;**[peanuts-native.dev](https://peanuts-native.dev/)**
 
+In the Discord I help players set up and build their games, collect bug reports for the developers, test new games and builds before release, and keep the server friendly.
+
 <br>
 
 ## Peanuts Native
