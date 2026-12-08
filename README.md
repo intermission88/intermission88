@@ -35,7 +35,7 @@ bottom screen shows a companion for that game: a map, your party, items or quest
 
 60+ pull requests so far:
 
-- 🎮 **19 games brought up** on the AYN Thor, including Minecraft Dungeons II, the LEGO games, Super Mario RPG and four Kirby titles
+- 🎮 **New games brought up** on the AYN Thor, including Minecraft Dungeons II, the LEGO games, Super Mario RPG and four Kirby titles
 - ⚡ **Performance and graphics fixes**: frame pacing, CPU threads, stutter and Vulkan rendering
 - 🖥️ **Bottom screen and overlay**: the stats page, the in-game overlay, CRT filters and play time
 - 🔧 **Tools**: the PC/Mac pack builder and a guide for adding new games
